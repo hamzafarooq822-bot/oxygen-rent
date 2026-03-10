@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oxygen Concentrator On Rent</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#f4f7fb;
+}
+
+header{
+background:#0b6fa4;
+color:white;
+padding:40px 20px;
+text-align:center;
+}
+
+nav{
+background:#084d73;
+text-align:center;
+padding:12px;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+padding:60px 20px;
+text-align:center;
+background:white;
+}
+
+.btn{
+display:inline-block;
+margin:10px;
+padding:14px 24px;
+border-radius:6px;
+color:white;
+text-decoration:none;
+font-size:17px;
+}
+
+.call{background:#28a745;}
+.whatsapp{background:#25D366;}
+
+section{
+padding:50px 20px;
+text-align:center;
+}
+
+.services{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+width:260px;
+border-radius:8px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+footer{
+background:#084d73;
+color:white;
+text-align:center;
+padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Oxygen Concentrator On Rent</h1>
+<p>Trusted Oxygen Equipment Supplier in Rawalpindi & Islamabad</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+<h2>Oxygen Concentrator Available on Rent</h2>
+<p>Get oxygen concentrator delivered to your doorstep in Rawalpindi & Islamabad.</p>
+
+<a href="tel:+923129766881" class="btn call">📞 Call Now</a>
+<a href="https://wa.me/923129766881" class="btn whatsapp">💬 WhatsApp</a>
+</div>
+
+<section id="services">
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Oxygen Concentrator Rental</h3>
+<p>High-quality oxygen concentrators available on rent for patients at home.</p>
+</div>
+
+<div class="card">
+<h3>Doorstep Delivery</h3>
+<p>Fast delivery service across Rawalpindi and Islamabad.</p>
+</div>
+
+<div class="card">
+<h3>24/7 Availability</h3>
+<p>Contact us anytime for oxygen equipment support.</p>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+
+<p><strong>Phone:</strong> +92 312 9766881</p>
+<p><strong>Service Area:</strong> Rawalpindi & Islamabad</p>
+
+<a href="tel:+923129766881" class="btn call">Call Now</a>
+
+</section>
+
+<footer>
+<p>© 2026 Oxygen Concentrator On Rent | Rawalpindi & Islamabad</p>
+</footer>
+
+</body>
+</html>
